@@ -26,7 +26,8 @@ DEFAULT_SETTINGS = {
     "port_gap": 6,
     "grid_enabled": True,
     "grid_size": 20,
-    "tube_threshold": 3.0
+    "tube_threshold": 3.0,
+    "lod_quality": 3  # 1=максимальное качество, 5=минимальное
 }
 
 SETTINGS_FILE = "bin/settings.json"
